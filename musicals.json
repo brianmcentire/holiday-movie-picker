@@ -7019,6 +7019,27 @@
   "title": "Operation Mistletoe",
   "year": "2024"
  },
+ "1386749": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance; from its genre and description it looks like a dialogue-driven diary-swap rom-com, with nothing suggesting songs are performed on screen.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV romance, and a diary-swap holiday romance of this type is typically dialogue-driven with only soundtrack music, so I'd expect no on-screen songs.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "The Perfect Christmas Date",
+  "year": "2026"
+ },
  "139380": {
   "music_hint": false,
   "opus": {
@@ -8964,6 +8985,27 @@
   "title": "A Keller Christmas Vacation",
   "year": "2025"
  },
+ "1547917": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance specifically; the description centres on glassblowing and romance, with nothing to suggest songs are performed on screen, so the typical holiday TV-movie format implies little or no singing.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 title specifically; the description and genres (a holiday romance TV movie about a glassblower) point to a dialogue-driven story with no on-screen singing beyond possible background carols.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Melt My Heart This Christmas",
+  "year": "2026"
+ },
  "1547918": {
   "fable": {
    "kind": "none",
@@ -9960,6 +10002,34 @@
   "title": "Mickey's Home Alone",
   "year": "2026"
  },
+ "1716604": {
+  "fable": {
+   "kind": "musical",
+   "knows_film": false,
+   "reason": "I don't know this 2026 special directly, but its 'Wizmas' title riffs on The Wiz, it carries a Music genre tag, and Disney's animated Proud Family holiday-movie format with Santa-replacement plot strongly points to a built-around-songs musical rather than a dialogue comedy with one or two numbers.",
+   "version": 1,
+   "why_asked": "disagree"
+  },
+  "music_hint": true,
+  "opus": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 2026 Proud Family special beyond its description, which is a dialogue-driven comedy plot; the Music genre tag and the franchise's habit of a musical number or two suggest some on-screen songs, but there's no evidence that songs carry the story.",
+   "songs": 2,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "musical",
+   "knows_film": false,
+   "reason": "I don't have reliable knowledge of this 2026 Proud Family holiday special; the Music genre tag and the Disney animated holiday-special format suggest several original songs carrying the story, but the song count is a guess.",
+   "songs": 5,
+   "version": 1
+  },
+  "title": "A Proud Family Wizmas",
+  "year": "2026"
+ },
  "1723884": {
   "fable": {
    "kind": "some_songs",
@@ -10177,6 +10247,27 @@
   "title": "Silent Night",
   "year": "2002"
  },
+ "1770388": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance specifically, and its toy-hunt premise suggests a dialogue-driven holiday rom-com with songs on the soundtrack at most, so it's labeled from the description alone.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV movie, and its romance-and-toy-hunt premise fits a standard holiday rom-com told in dialogue with songs only on the soundtrack.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Love on the Christmas List",
+  "year": "2026"
+ },
  "1773006": {
   "music_hint": false,
   "opus": {
@@ -10196,6 +10287,48 @@
    "version": 1
   },
   "title": "Mr. & Mrs. Christmas",
+  "year": "2026"
+ },
+ "1773035": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance-comedy, and nothing in the description points to on-screen performances; the 'based on song' keyword suggests only that a song inspired the story, so it likely has at most incidental music.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV movie; it reads as a standard holiday romance with a proposal plot, and the 'based on song' keyword likely just refers to a title or theme tie-in rather than on-screen performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Snow Globe Town",
+  "year": "2026"
+ },
+ "1773042": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance-comedy specifically, and nothing in its genres, keywords or wish-granting premise suggests on-screen musical numbers, so it is most likely a dialogue-driven holiday movie.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV movie, and its romance-comedy-fantasy premise and keywords point to a dialogue-driven story with no sign of on-screen musical numbers.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Return to Santa",
   "year": "2026"
  },
  "1773195": {
@@ -10219,6 +10352,48 @@
   "title": "Winter Wonderlanes",
   "year": "2026"
  },
+ "1773318": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this specific 2026 TV movie; going by its genres and premise, it looks like a dialogue-driven cooking romance-comedy with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV movie, and its genres, keywords and description point to a dialogue-driven holiday romance about cooking and family with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "The Christmas Eve Feast",
+  "year": "2026"
+ },
+ "1773322": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, and nothing in the description of a tree-farm delivery-app story suggests songs are performed on screen, so this is a guess based on typical Christmas TV romcoms.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV movie; going by its romantic-comedy premise about a tree delivery app, it reads as a standard holiday rom-com with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Christmas Delivered",
+  "year": "2026"
+ },
  "1773329": {
   "music_hint": false,
   "opus": {
@@ -10238,6 +10413,27 @@
    "version": 1
   },
   "title": "Double Booked for the Holidays",
+  "year": "2026"
+ },
+ "1773330": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, and its description and keywords point to a dialogue-driven veterinarian holiday romance with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 title; the description and genres point to a standard holiday romantic comedy about a vet and a dog, with no sign that songs are performed on screen.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Christmas in Blue Dog Valley",
   "year": "2026"
  },
  "1773334": {
@@ -10483,6 +10679,34 @@
   },
   "title": "A Disney Christmas Gift",
   "year": "1982"
+ },
+ "1780407": {
+  "fable": {
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I have no reliable knowledge of this 2026 Apple Peanuts special, and apart from the one-off 'A Summer Musical,' the Snoopy Presents specials are dialogue-and-visual-gag driven with a jazz score and at most a carol or themed song, so I agree with both reviewers' low-confidence 'some_songs' call.",
+   "version": 1,
+   "why_asked": "unsure"
+  },
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "This is a 2026 Peanuts special I have no reliable details on; Peanuts specials are usually dialogue-driven with a jazz score and maybe one carol scene, and the '12 Days of Christmas' theme suggests at most one song-based sequence.",
+   "songs": 1,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 2026 title, so I'm inferring from the description and the '12 Days of Christmas' keyword that it's a Peanuts-style holiday special with likely a song or two, but the story is probably told mostly through visual comedy and dialogue.",
+   "songs": 1,
+   "version": 1
+  },
+  "title": "Snoopy Presents: 12 Days of Snoopy",
+  "year": "2026"
  },
  "1783631": {
   "music_hint": false,
@@ -13025,6 +13249,34 @@
   },
   "title": "Sesame Street: Elmo Saves Christmas",
   "year": "1996"
+ },
+ "27933": {
+  "fable": {
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This 2005 direct-to-video Classic Media sequel narrated by Burt Reynolds is a dialogue-driven comedy about Frosty bringing magic to Evergreen, with the familiar title song and perhaps a brief number but not built around musical performances.",
+   "version": 1,
+   "why_asked": "unsure"
+  },
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This 2005 direct-to-video Classic Media sequel, narrated by Burt Reynolds, uses the familiar title song and perhaps a number or two, but as I recall its story is told mostly through dialogue rather than built around songs.",
+   "songs": 2,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This 2005 direct-to-video Frosty sequel is mostly dialogue-driven, with the classic Frosty theme and perhaps a song or two, but my recall of its exact musical content is limited and it is not built around its songs.",
+   "songs": 2,
+   "version": 1
+  },
+  "title": "The Legend of Frosty the Snowman",
+  "year": "2005"
  },
  "279442": {
   "music_hint": false,

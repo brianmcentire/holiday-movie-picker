@@ -3215,6 +3215,18 @@
   "version": 2,
   "year": "2024"
  },
+ "1386749": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "I don't know this film itself, but the title and description mark it as a Christmas romance built around holiday magic and the Christmas season, the classic Hallmark-style holiday movie.",
+  "referee": null,
+  "title": "The Perfect Christmas Date",
+  "version": 2,
+  "year": "2026"
+ },
  "139380": {
   "confidence": "high",
   "haiku": "about",
@@ -4127,6 +4139,18 @@
   "version": 2,
   "year": "2025"
  },
+ "1547917": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Christmas-titled holiday romance TV movie in the Hallmark mold, where the holiday fair and Christmas season are likely central to the story and its spirit.",
+  "referee": "It is a Hallmark-style Christmas TV romance whose title, branding and likely holiday-fair setting make the season the fabric of the story, which matches the guide's own example of an 'about' film.",
+  "title": "Melt My Heart This Christmas",
+  "version": 2,
+  "year": "2026"
+ },
  "1547918": {
   "confidence": "medium",
   "haiku": "about",
@@ -4595,6 +4619,18 @@
   "version": 2,
   "year": "2026"
  },
+ "1716604": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "The plot centers on Penny replacing Santa on Christmas Eve and rediscovering the Christmas spirit, making the holiday the core subject.",
+  "referee": null,
+  "title": "A Proud Family Wizmas",
+  "version": 2,
+  "year": "2026"
+ },
  "17207": {
   "confidence": "medium",
   "haiku": "adjacent",
@@ -4727,6 +4763,18 @@
   "version": 2,
   "year": "2002"
  },
+ "1770388": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A TV-style Christmas romance built around hunting the season's hottest toy and discovering Christmas magic, so the holiday is the subject throughout.",
+  "referee": null,
+  "title": "Love on the Christmas List",
+  "version": 2,
+  "year": "2026"
+ },
  "1773006": {
   "confidence": "high",
   "haiku": "about",
@@ -4736,6 +4784,30 @@
   "reason": "A Hallmark-style Christmas romance centered on reviving a town Christmas Market and on family Christmas traditions, so the holiday is the subject.",
   "referee": null,
   "title": "Mr. & Mrs. Christmas",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773035": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Christmas romance set in a town famous for holiday traditions, where the festive celebrations drive the romance and its themes of love, family and Christmas, which makes it a Hallmark-style Christmas movie through and through.",
+  "referee": null,
+  "title": "Snow Globe Town",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773042": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Christmas romantic comedy where Santa granting a childhood letter's wishes drives the whole plot, making the holiday its subject.",
+  "referee": null,
+  "title": "Return to Santa",
   "version": 2,
   "year": "2026"
  },
@@ -4751,6 +4823,30 @@
   "version": 2,
   "year": "2026"
  },
+ "1773318": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "I don't know this film, but by its description it is a holiday romance-comedy built around preparing a family's traditional Feast of the Seven Fishes on Christmas Eve, which makes the Christmas tradition its subject.",
+  "referee": null,
+  "title": "The Christmas Eve Feast",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773322": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Christmas TV-style romance set at a Christmas tree farm during a holiday visit, where the season is central to the story's premise and spirit.",
+  "referee": null,
+  "title": "Christmas Delivered",
+  "version": 2,
+  "year": "2026"
+ },
  "1773329": {
   "confidence": "high",
   "haiku": "about",
@@ -4760,6 +4856,18 @@
   "reason": "This is a Hallmark-style Christmas romance built around the twins' first Christmas without their mom and a holiday trip to Hay-on-Wye, so Christmas is central to its premise and emotional arc.",
   "referee": null,
   "title": "Double Booked for the Holidays",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773330": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Christmas-titled small-town holiday romance with a mysterious guiding dog, fitting the Hallmark-style Christmas movie mold where the holiday drives the story and its payoff.",
+  "referee": null,
+  "title": "Christmas in Blue Dog Valley",
   "version": 2,
   "year": "2026"
  },
@@ -4882,6 +4990,18 @@
   "title": "A Disney Christmas Gift",
   "version": 2,
   "year": "1982"
+ },
+ "1780407": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Snoopy Christmas special built around getting off Santa's naughty list and the 12 Days of Christmas, so the holiday is clearly the subject.",
+  "referee": null,
+  "title": "Snoopy Presents: 12 Days of Snoopy",
+  "version": 2,
+  "year": "2026"
  },
  "1783631": {
   "confidence": "high",
@@ -6226,6 +6346,18 @@
   "title": "Sesame Street: Elmo Saves Christmas",
   "version": 2,
   "year": "1996"
+ },
+ "27933": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": true,
+  "level": "about",
+  "opus": "about",
+  "reason": "This direct-to-video Frosty sequel, narrated by Burgess Meredith-style storytelling (Burt Reynolds), centers on the iconic Christmas-song character and magic-of-the-season themes, so it is marketed and viewed as a Christmas special even though the plot focuses on wintry magic rather than Christmas itself.",
+  "referee": "As a Frosty the Snowman sequel whose whole story is the seasonal magic of a Christmas icon, it is watched and understood as a Christmas special even though explicit Christmas traditions are light.",
+  "title": "The Legend of Frosty the Snowman",
+  "version": 2,
+  "year": "2005"
  },
  "279442": {
   "confidence": "medium",
