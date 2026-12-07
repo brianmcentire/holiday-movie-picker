@@ -1379,6 +1379,18 @@
   "version": 2,
   "year": "2026"
  },
+ "113893": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Hallmark-style family TV movie about orphans finding a home for Christmas, with a toy factory and the holiday as its emotional payoff, making Christmas central to the story.",
+  "referee": "A made-for-TV family Christmas movie whose toy-factory setting, holiday deadline and 'home for Christmas' payoff make the holiday the heart of the story.",
+  "title": "The Three Gifts",
+  "version": 2,
+  "year": "2009"
+ },
  "11395": {
   "confidence": "high",
   "haiku": "about",
@@ -2327,6 +2339,18 @@
   "version": 2,
   "year": "2025"
  },
+ "1260649": {
+  "confidence": "low",
+  "haiku": "adjacent",
+  "knows_film": false,
+  "level": "adjacent",
+  "opus": "adjacent",
+  "reason": "This unreleased sequel is set for a December 2026 release, and its keywords mention Christmas, winter and snow, which suggests a holiday-season setting, but the plot centers on the game breaking into the real world, so the holiday likely serves as backdrop.",
+  "referee": "The keywords and release timing point to a Christmas-season setting, but this is a franchise adventure about the game invading the real world, so the holiday most likely serves as wintry backdrop rather than shaping the story.",
+  "title": "Jumanji: Open World",
+  "version": 2,
+  "year": "2026"
+ },
  "1261825": {
   "confidence": "high",
   "haiku": "about",
@@ -2840,6 +2864,18 @@
   "reason": "A Netflix Christmas variety special built entirely around holiday songs, duets and festive comedy sketches, so Christmas is its whole subject.",
   "referee": null,
   "title": "A Nonsense Christmas with Sabrina Carpenter",
+  "version": 2,
+  "year": "2024"
+ },
+ "1358947": {
+  "confidence": "medium",
+  "haiku": "none",
+  "knows_film": true,
+  "level": "none",
+  "opus": "none",
+  "reason": "This 2024 Simpsons Disney+ short is a Halloween spoof starring Sideshow Bob and Disney villains; its Christmas elements are parody gags rather than a real holiday focus, and Halloween isn't one of the covered holidays.",
+  "referee": "This Simpsons short is a Halloween special that uses Christmas only as a parodied foil in a Christmas-creep gag, so it has no meaningful tie to the picker's covered holidays.",
+  "title": "The Most Wonderful Time of the Year",
   "version": 2,
   "year": "2024"
  },
@@ -4343,6 +4379,18 @@
   "version": 2,
   "year": "1963"
  },
+ "1588626": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": true,
+  "level": "about",
+  "opus": "about",
+  "reason": "Adaptation of Christina Lauren's novel about a Christmas time loop during a family holiday cabin vacation, a Christmas romance through and through.",
+  "referee": null,
+  "title": "In a Holidaze",
+  "version": 2,
+  "year": "2026"
+ },
  "1592343": {
   "confidence": "high",
   "haiku": "about",
@@ -4751,6 +4799,18 @@
   "version": 2,
   "year": "2013"
  },
+ "175790": {
+  "confidence": "low",
+  "haiku": "about",
+  "knows_film": true,
+  "level": "set_at",
+  "opus": "adjacent",
+  "reason": "This Filmation TV special is a Snow White adventure sequel whose Christmas framing is mostly titular and wintry backdrop rather than central to the story, though it aired as a Christmas special.",
+  "referee": "A Snow White fairy-tale adventure whose Christmas framing (opening celebration and reunion payoff) and wintry premise shape its mood without Christmas being the story's subject.",
+  "title": "A Snow White Christmas",
+  "version": 2,
+  "year": "1980"
+ },
  "17639": {
   "confidence": "medium",
   "haiku": "about",
@@ -4772,6 +4832,18 @@
   "reason": "A TV-style Christmas romance built around hunting the season's hottest toy and discovering Christmas magic, so the holiday is the subject throughout.",
   "referee": null,
   "title": "Love on the Christmas List",
+  "version": 2,
+  "year": "2026"
+ },
+ "1772765": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "This is a made-for-TV-style Christmas romance centered on planning a holiday party at a ski resort over Christmas, which makes the holiday the core of the story.",
+  "referee": null,
+  "title": "'Tis the Season for Setups",
   "version": 2,
   "year": "2026"
  },
@@ -4820,6 +4892,54 @@
   "reason": "This appears to be a Hallmark-style holiday romance in which a Thanksgiving homecoming and a winter tournament to save the family bowling alley, tagged Christmas, make the season central to the story.",
   "referee": "It is a Hallmark-style Thanksgiving-to-Christmas homecoming romance whose title, framing and emotional payoff are steeped in the holiday season, which squarely fits the rubric's holiday-romance example.",
   "title": "Winter Wonderlanes",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773286": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Hallmark Christmas romance built around a magical Christmas ornament and a race before Christmas Day, so the holiday is the subject.",
+  "referee": null,
+  "title": "The Snowflake Effect",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773293": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Hallmark Christmas romance built around getting home for Christmas is a holiday movie through and through, even though I don't know this specific 2026 film.",
+  "referee": null,
+  "title": "Miles to Christmas",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773298": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Hanukkah romance whose magic menorah and eight-night structure make the holiday central to the story, in the mold of TV holiday romances.",
+  "referee": null,
+  "title": "Eight Nights for Love",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773316": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Hallmark Christmas romance centered on a town's traditional holiday scavenger hunt, so the holiday and its traditions are the subject.",
+  "referee": null,
+  "title": "The Most Wonderful Secret",
   "version": 2,
   "year": "2026"
  },
@@ -4940,6 +5060,18 @@
   "reason": "A Hallmark Christmas romance centered on a family inn at Christmas and a tour of Danish holiday hygge traditions, so the holiday is the subject.",
   "referee": null,
   "title": "A Danish Christmas",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773374": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "Going only on the description and keywords, this appears to be a Christmas romance built around a Santa-like figure, so the holiday and its spirit are likely central to the story.",
+  "referee": "A Santa-centered Christmas romance in the made-for-TV mold, where belief in St. Nick and the holiday spirit drive both the family story and the romance, making Christmas the subject.",
+  "title": "Adopting St. Nick",
   "version": 2,
   "year": "2026"
  },
@@ -6742,6 +6874,18 @@
   "title": "I'll Be Seeing You",
   "version": 2,
   "year": "1944"
+ },
+ "307713": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "Santa challenges a bully to earn a gift from a real friend by Christmas, making the holiday and its spirit of kindness central to the story.",
+  "referee": "Santa's challenge to earn a Christmas present from a real friend makes the holiday, its gift-giving tradition and its spirit of kindness the core of the premise and the moral payoff.",
+  "title": "Monster & Me",
+  "version": 2,
+  "year": "2013"
  },
  "308084": {
   "confidence": "medium",
@@ -9226,6 +9370,18 @@
   "title": "The Year Without a Santa Claus",
   "version": 2,
   "year": "2006"
+ },
+ "50613": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A TV-style family drama whose reconciliation story is built around 'one amazing Christmas,' making the holiday central to its emotional premise and payoff.",
+  "referee": "It is a made-for-TV Christmas family drama whose reconciliation is framed as a Christmas miracle, so the holiday carries the premise and the emotional payoff.",
+  "title": "Angel in the Family",
+  "version": 2,
+  "year": "2004"
  },
  "50616": {
   "confidence": "medium",
@@ -14362,6 +14518,18 @@
   "title": "Scentsational Christmas",
   "version": 2,
   "year": "2022"
+ },
+ "9778": {
+  "confidence": "medium",
+  "haiku": "set_at",
+  "knows_film": true,
+  "level": "set_at",
+  "opus": "set_at",
+  "reason": "The meet-cute happens while Christmas shopping at Bloomingdale's and the reunion returns to the holiday season, giving the film its wintry Christmas-in-New-York romance mood, though the story is about fate and soulmates rather than the holiday itself.",
+  "referee": "Serendipity is a fate-driven romance rather than a Christmas story, but its holiday-shopping meet-cute and wintry Christmas-season reunion in New York shape its mood and key scenes.",
+  "title": "Serendipity",
+  "version": 2,
+  "year": "2001"
  },
  "983224": {
   "confidence": "medium",

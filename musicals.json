@@ -3087,6 +3087,27 @@
   "title": "The Man with the Bag",
   "year": "2026"
  },
+ "113893": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "This appears to be a 2009 Hallmark-style family Christmas TV movie about orphans finding a home, a dialogue-driven drama with no known musical performances, though I don't know the film specifically.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2009 TV movie specifically; the description and genres point to a family drama about orphans at a ranch with no sign of performed songs, so I'm assuming dialogue-driven storytelling with at most background music.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "The Three Gifts",
+  "year": "2009"
+ },
  "11395": {
   "music_hint": false,
   "opus": {
@@ -5158,6 +5179,27 @@
   },
   "title": "Merv",
   "year": "2025"
+ },
+ "1260649": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "An unreleased 2026 action-adventure comedy sequel in the Jumanji franchise. Earlier entries had no real on-screen song performances, so songs are unlikely to feature here beyond the soundtrack.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I have no reliable knowledge of this 2026 title, but it is an adventure comedy sequel in the Jumanji franchise, whose films are dialogue- and action-driven with no full on-screen musical numbers, so I expect songs only on the soundtrack.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Jumanji: Open World",
+  "year": "2026"
  },
  "1261825": {
   "fable": {
@@ -9406,6 +9448,27 @@
   "title": "Donovan's Reef",
   "year": "1963"
  },
+ "1588626": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this specific 2026 film beyond knowing it adapts Christina Lauren's time-loop rom-com novel, and nothing in the source or description suggests on-screen musical numbers, so it most likely has none or only a brief carol moment.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "This is a romcom adapted from Christina Lauren's novel 'In a Holidaze', a time-loop story told through dialogue, with Christmas songs likely only on the soundtrack and no on-screen performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "In a Holidaze",
+  "year": "2026"
+ },
  "1592343": {
   "music_hint": false,
   "opus": {
@@ -10226,6 +10289,34 @@
   "title": "Free Birds",
   "year": "2013"
  },
+ "175790": {
+  "fable": {
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This Filmation special is an adventure story told mostly in dialogue with a handful of incidental songs (the giants and Snow White sing a few numbers), not one built around its musical numbers, so it fits some_songs as both reviewers suggested.",
+   "version": 1,
+   "why_asked": "unsure"
+  },
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This 1980 Filmation animated special is, as best I recall, a dialogue-driven adventure with at most a song or two rather than one built around musical numbers, though I'm not certain of the song count.",
+   "songs": 1,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 1980 Filmation-style TV special well; as an animated holiday adaptation it likely has a few songs, but I can't confirm it is built around them, so I lean toward a story told mostly in dialogue with some songs.",
+   "songs": 3,
+   "version": 1
+  },
+  "title": "A Snow White Christmas",
+  "year": "1980"
+ },
  "17639": {
   "music_hint": false,
   "opus": {
@@ -10266,6 +10357,27 @@
    "version": 1
   },
   "title": "Love on the Christmas List",
+  "year": "2026"
+ },
+ "1772765": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this title specifically, but it reads like a standard dialogue-driven Christmas romance TV movie about a party planner at a ski lodge, with no sign that songs are performed on screen, and its holiday party could include at most an incidental number.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV movie specifically; the description and genre point to a standard dialogue-driven holiday romance with no sign of on-screen singing beyond a possible incidental carol or party moment.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "'Tis the Season for Setups",
   "year": "2026"
  },
  "1773006": {
@@ -10350,6 +10462,90 @@
    "version": 1
   },
   "title": "Winter Wonderlanes",
+  "year": "2026"
+ },
+ "1773286": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 Hallmark-style romantic comedy, and nothing in its genres or premise of a magical ornament chase across Chicago suggests on-screen singing beyond perhaps a passing moment.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 title; the description and Hallmark-style romcom tags point to a dialogue-driven story with no on-screen singing beyond possibly a brief carol moment.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "The Snowflake Effect",
+  "year": "2026"
+ },
+ "1773293": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this specific 2026 Hallmark title, and it looks like a typical dialogue-driven road-trip holiday romance with no sign of songs being performed on screen.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 title specifically, but it appears to be a standard Hallmark-style romantic comedy road trip with no indication of on-screen musical performances beyond possible soundtrack music.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Miles to Christmas",
+  "year": "2026"
+ },
+ "1773298": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 Hanukkah time-travel romance TV movie, and nothing in its genres or description suggests musical performances, so it is most likely a dialogue-driven romance with music only on the soundtrack.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV movie; the description and genres point to a dialogue-driven holiday romance with time travel, with nothing suggesting on-screen musical performances beyond possible incidental music.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Eight Nights for Love",
+  "year": "2026"
+ },
+ "1773316": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 Hallmark movie, and its description suggests a typical dialogue-driven romance built around a scavenger hunt, with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 title, but the description and Hallmark-style romance genre point to a dialogue-driven story with only soundtrack music and no notable on-screen singing.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "The Most Wonderful Secret",
   "year": "2026"
  },
  "1773318": {
@@ -10568,6 +10764,27 @@
    "version": 1
   },
   "title": "A Danish Christmas",
+  "year": "2026"
+ },
+ "1773374": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV movie, and its romance-comedy premise about a retirement-community Santa suggests a dialogue-driven story with at most incidental caroling.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV movie, and its romance-comedy premise with no musical keywords suggests a dialogue-driven holiday story with at most background music.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Adopting St. Nick",
   "year": "2026"
  },
  "1773378": {
@@ -14029,6 +14246,27 @@
   },
   "title": "I'll Be Seeing You",
   "year": "1944"
+ },
+ "307713": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't specifically know this small family Christmas film, and its description points to a dialogue-driven moral tale about a bully with no sign of musical numbers.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2013 family Christmas film specifically; the description describes a dialogue-driven moral story about a bully and Santa with no indication of on-screen musical numbers.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Monster & Me",
+  "year": "2013"
  },
  "308084": {
   "music_hint": false,
@@ -19043,6 +19281,27 @@
   },
   "title": "The Year Without a Santa Claus",
   "year": "2006"
+ },
+ "50613": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2004 Christmas TV drama well, and its description of estranged sisters reconciling at Christmas suggests a dialogue-driven family story with no notable on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2004 Christmas TV drama beyond its description, which describes a family reconciliation story with no sign of on-screen musical numbers, so I'm treating it as a dialogue-driven drama.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Angel in the Family",
+  "year": "2004"
  },
  "50616": {
   "music_hint": false,
@@ -29748,6 +30007,27 @@
   },
   "title": "Scentsational Christmas",
   "year": "2022"
+ },
+ "9778": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "high",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "Serendipity is a dialogue-driven romantic comedy whose music (e.g., Nick Drake, Alan Silvestri's score) is on the soundtrack, with no notable on-screen song performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "high",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "Serendipity is a dialogue-driven romantic comedy with a pop soundtrack and no notable on-screen singing or performance numbers.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Serendipity",
+  "year": "2001"
  },
  "983224": {
   "fable": {
