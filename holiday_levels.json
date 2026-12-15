@@ -4715,6 +4715,18 @@
   "version": 2,
   "year": "2026"
  },
+ "1733866": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Christmas romance built around choirs competing for the cathedral's Christmas Eve concert, so the holiday is central to the story.",
+  "referee": null,
+  "title": "Christmas in Canterbury",
+  "version": 2,
+  "year": "2026"
+ },
  "17379": {
   "confidence": "medium",
   "haiku": "adjacent",
@@ -4811,6 +4823,18 @@
   "version": 2,
   "year": "1980"
  },
+ "1761233": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Christmas romance built on a Christmas Carol-style premise with Christmas Spirits helping the heroine rediscover the meaning of the holiday, so Christmas is the subject.",
+  "referee": null,
+  "title": "A Toymaker's Christmas Romance",
+  "version": 2,
+  "year": "2026"
+ },
  "17639": {
   "confidence": "medium",
   "haiku": "about",
@@ -4892,6 +4916,18 @@
   "reason": "This appears to be a Hallmark-style holiday romance in which a Thanksgiving homecoming and a winter tournament to save the family bowling alley, tagged Christmas, make the season central to the story.",
   "referee": "It is a Hallmark-style Thanksgiving-to-Christmas homecoming romance whose title, framing and emotional payoff are steeped in the holiday season, which squarely fits the rubric's holiday-romance example.",
   "title": "Winter Wonderlanes",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773280": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Hallmark-style Christmas second-chance romance with a guardian angel in a small Vermont town, where the holiday and its spirit drive the story.",
+  "referee": null,
+  "title": "An Angel in My Stocking",
   "version": 2,
   "year": "2026"
  },
@@ -5003,6 +5039,18 @@
   "version": 2,
   "year": "2026"
  },
+ "1773340": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Hallmark-style Christmas romance built around a Christmas-themed bar and holiday challenges, so the holiday is central to the story.",
+  "referee": null,
+  "title": "Mistletoe and Mimosas",
+  "version": 2,
+  "year": "2026"
+ },
  "1773345": {
   "confidence": "medium",
   "haiku": "about",
@@ -5024,6 +5072,18 @@
   "reason": "From the description and keywords, this appears to be a made-for-TV-style Christmas romance built around a hometown Christmas return and a holiday event, which places the holiday at the heart of the story.",
   "referee": "This is a formulaic made-for-TV Christmas romance whose homecoming, holiday ranch event and emotional payoff all revolve around Christmas, which is exactly the Hallmark-style case the \"about\" level describes.",
   "title": "My Christmas Cowboy",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773353": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "Appears to be a TV-style Christmas romance where finding love, family reconciliation and peace in time for Christmas form the core of the story and its payoff.",
+  "referee": "A TV-style Christmas romance whose central goal (finding Ed love in time for the holiday) and emotional payoff (joy, love and peace for Christmas) are built around the holiday, matching the Hallmark-style Christmas romance archetype.",
+  "title": "A Season of Promises",
   "version": 2,
   "year": "2026"
  },
@@ -5180,6 +5240,30 @@
   "reason": "A Christmas-titled romantic comedy sequel centered on planning a dream Christmas wedding during the holiday season, making Christmas the core subject.",
   "referee": null,
   "title": "Christmas Everyday: Married and Bright",
+  "version": 2,
+  "year": "2026"
+ },
+ "1799520": {
+  "confidence": "medium",
+  "haiku": "set_at",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "I don't know this film, but the title, Christmas keywords and premise suggest a Hallmark-style Christmas romance where the holiday runs through the story and its emotional payoff.",
+  "referee": "Judging from its title, genre and premise rather than knowledge of the film, it appears to be a holiday-branded Christmas romance of the Hallmark type, where the season's traditions and spirit likely run through the healing-and-new-love story.",
+  "title": "Christmas from the Heart",
+  "version": 2,
+  "year": "2026"
+ },
+ "1799521": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "I don't know this film, but the title and premise suggest a TV-style Christmas romance built around a holiday family reunion, which typically makes the holiday its subject.",
+  "referee": "The title and premise mark this as a made-for-TV Christmas romance, where reuniting a family for the holidays and the Christmas spirit form the story's subject and emotional payoff.",
+  "title": "Mending Hearts for Christmas",
   "version": 2,
   "year": "2026"
  },
@@ -7727,6 +7811,18 @@
   "version": 2,
   "year": "2015"
  },
+ "374408": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A visualization of Clement Clarke Moore's Christmas Eve poem is inherently about Christmas and Santa's visit, though I don't know this particular 1946 short.",
+  "referee": "A direct visualization of \"A Visit from St. Nicholas\" has Christmas Eve and Santa's visit as its entire subject.",
+  "title": "The Night Before Christmas",
+  "version": 2,
+  "year": "1946"
+ },
  "37615": {
   "confidence": "medium",
   "haiku": "adjacent",
@@ -7762,6 +7858,18 @@
   "title": "Office Christmas Party",
   "version": 2,
   "year": "2016"
+ },
+ "38580": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": true,
+  "level": "set_at",
+  "opus": "set_at",
+  "reason": "Disney's wordless short of Andersen's tale is set on a cold winter/New Year's-Christmas night, and the season's warmth and feasting contrast with the girl's poverty, but it is a tragic fable about poverty and longing rather than a story about the holiday itself.",
+  "referee": "The holiday-night setting gives the tragedy its painful contrast between festive plenty and the girl's destitution, but the short is a fable about poverty and longing rather than a story about the holiday itself.",
+  "title": "The Little Matchgirl",
+  "version": 2,
+  "year": "2006"
  },
  "393196": {
   "confidence": "high",
@@ -8506,6 +8614,18 @@
   "title": "Christmas Comes to Pac-land",
   "version": 2,
   "year": "1982"
+ },
+ "46239": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": true,
+  "level": "about",
+  "opus": "about",
+  "reason": "This MGM Happy Harmonies cartoon builds its whole story around Christmas Eve, a reading of 'A Visit from St. Nicholas,' and a cat posing as Santa who is thwarted when the toys he brings come to life, so the holiday is its subject.",
+  "referee": null,
+  "title": "Alias St. Nick",
+  "version": 2,
+  "year": "1935"
  },
  "46240": {
   "confidence": "high",
@@ -11132,6 +11252,18 @@
   "reason": "A Hallmark Christmas romance in the Evergreen series where a skeptical writer covers the town's Christmas passion, so the holiday spirit is the core subject.",
   "referee": null,
   "title": "Christmas in Evergreen: Tidings of Joy",
+  "version": 2,
+  "year": "2019"
+ },
+ "630922": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": true,
+  "level": "about",
+  "opus": "about",
+  "reason": "A Hallmark Christmas romance in which amnesiac Lucy reconnects with her ex in a festive small town, with Christmas traditions and the holiday spirit running through the whole story.",
+  "referee": null,
+  "title": "Christmas On My Mind",
   "version": 2,
   "year": "2019"
  },

@@ -10142,6 +10142,34 @@
   "title": "Holiday Touchdown: A Bears Love Story",
   "year": "2026"
  },
+ "1733866": {
+  "fable": {
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV movie, but a choir-competition holiday romance would feature a few rehearsal and concert pieces while the story is carried by dialogue and the romance, so it fits some_songs rather than a full musical.",
+   "version": 1,
+   "why_asked": "unsure"
+  },
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, but its competing-choirs premise suggests several choir rehearsal and concert performances within a story still told mainly through dialogue.",
+   "songs": 3,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV movie, but a romantic comedy about rival choirs likely includes several choir performances and a concert finale while the story is carried mostly by dialogue and romance.",
+   "songs": 4,
+   "version": 1
+  },
+  "title": "Christmas in Canterbury",
+  "year": "2026"
+ },
  "17379": {
   "music_hint": false,
   "opus": {
@@ -10317,6 +10345,27 @@
   "title": "A Snow White Christmas",
   "year": "1980"
  },
+ "1761233": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, and its description of a Christmas Carol-style toy company story with a former flame suggests a typical dialogue-driven holiday TV movie without featured song performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV movie specifically, but the description and genres point to a standard holiday romance told through dialogue with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "A Toymaker's Christmas Romance",
+  "year": "2026"
+ },
  "17639": {
   "music_hint": false,
   "opus": {
@@ -10462,6 +10511,27 @@
    "version": 1
   },
   "title": "Winter Wonderlanes",
+  "year": "2026"
+ },
+ "1773280": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, and its description and keywords point to a dialogue-driven reconciliation story with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 title; the genres and keywords point to a standard romantic TV holiday movie told through dialogue, with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "An Angel in My Stocking",
   "year": "2026"
  },
  "1773286": {
@@ -10653,6 +10723,34 @@
   "title": "Our Holiday Playbook",
   "year": "2026"
  },
+ "1773340": {
+  "fable": {
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV movie, and its rival-bar-owner holiday rom-com premise points to a dialogue-driven story with music only on the soundtrack, so absent evidence of an on-screen song it should stay out of the filter.",
+   "version": 1,
+   "why_asked": "unsure"
+  },
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, and a bar-competition rom-com plot suggests it is mostly dialogue, with perhaps a karaoke or performance scene during the holiday challenges.",
+   "songs": 1,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV movie, and its romantic-comedy premise about rival bar owners and holiday challenges suggests dialogue-driven storytelling with only soundtrack music, though a brief bar performance is possible.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Mistletoe and Mimosas",
+  "year": "2026"
+ },
  "1773345": {
   "music_hint": false,
   "opus": {
@@ -10693,6 +10791,27 @@
    "version": 1
   },
   "title": "My Christmas Cowboy",
+  "year": "2026"
+ },
+ "1773353": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this title specifically; it appears to be a dialogue-driven family romance TV movie about sisters helping their father date, with nothing to suggest on-screen musical numbers.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 title; the description and genres (romance, comedy, drama TV movie about sisters helping their father date) point to a dialogue-driven holiday film with no indication of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "A Season of Promises",
   "year": "2026"
  },
  "1773357": {
@@ -11007,6 +11126,48 @@
    "version": 1
   },
   "title": "Christmas Everyday: Married and Bright",
+  "year": "2026"
+ },
+ "1799520": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance specifically, but its premise and genres point to a dialogue-driven holiday romance with no indication of songs as a feature, so this label is inferred rather than known.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV romance, and its genres and plot (a widow in Lisbon falling for the transplant recipient's brother) point to a dialogue-driven holiday romcom without on-screen musical numbers.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Christmas from the Heart",
+  "year": "2026"
+ },
+ "1799521": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 title, and the description points to a dialogue-driven holiday romance about family reconciliation with nothing suggesting musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 title, and the description reads like a standard holiday romance drama with no sign of on-screen singing, so I'm assuming songs are at most incidental.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Mending Hearts for Christmas",
   "year": "2026"
  },
  "1800082": {
@@ -15896,6 +16057,27 @@
   "title": "Stick Man",
   "year": "2015"
  },
+ "374408": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't specifically know this 1946 short, and from its description it appears to be a narrated visualization of the Clement Clarke Moore poem rather than a song-driven piece, so no on-screen songs are assumed.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't have reliable knowledge of this 1946 poem adaptation; a visualization of 'A Visit from St. Nicholas' with some animation is likely told through narration and visuals rather than on-screen songs, though a carol or two is possible.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "The Night Before Christmas",
+  "year": "1946"
+ },
  "37615": {
   "music_hint": false,
   "opus": {
@@ -15966,6 +16148,27 @@
   },
   "title": "Office Christmas Party",
   "year": "2016"
+ },
+ "38580": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "high",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "Disney's wordless 2006 short is set to Borodin's String Quartet No. 2 (Nocturne) on the soundtrack, with no singing on screen.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "high",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "This 2006 Disney short (originally planned for Fantasia 2000) has no dialogue or sung lyrics; it tells the story visually over Borodin's string quartet music, so there are no songs performed on screen.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "The Little Matchgirl",
+  "year": "2006"
  },
  "393196": {
   "music_hint": false,
@@ -17501,6 +17704,34 @@
   },
   "title": "Christmas Comes to Pac-land",
   "year": "1982"
+ },
+ "46239": {
+  "fable": {
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This Hugh Harman Happy Harmonies short is a scored cat-and-mouse Santa-impersonation gag cartoon with only brief sung or rhymed passages, not built around full musical numbers.",
+   "version": 1,
+   "why_asked": "unsure"
+  },
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This short MGM Happy Harmonies cartoon is scored throughout and may include a brief sung or rhymed sequence, but it is mainly a cat-and-mouse gag story rather than a song-driven piece.",
+   "songs": 1,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This 1935 MGM Happy Harmonies Technicolor short (Hugh Harman) runs about 8 minutes and has a lightly musical score with a few sung bits, but its story is driven by the cat's Santa disguise and chase action rather than by full song numbers.",
+   "songs": 2,
+   "version": 1
+  },
+  "title": "Alias St. Nick",
+  "year": "1935"
  },
  "46240": {
   "music_hint": false,
@@ -22843,6 +23074,27 @@
    "version": 1
   },
   "title": "Christmas in Evergreen: Tidings of Joy",
+  "year": "2019"
+ },
+ "630922": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "This Hallmark romance (Ashley Greene, Andrew Walker) about an amnesiac bride is told through dialogue, and I don't recall any notable on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "This looks like a standard Christmas romance with an amnesia plot, and I don't know the film well enough to recall any on-screen singing, so I'm assuming songs are only on the soundtrack.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Christmas On My Mind",
   "year": "2019"
  },
  "630923": {
