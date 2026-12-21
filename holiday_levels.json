@@ -335,6 +335,18 @@
   "version": 2,
   "year": "2022"
  },
+ "1026880": {
+  "confidence": "medium",
+  "haiku": "none",
+  "knows_film": true,
+  "level": "none",
+  "opus": "none",
+  "reason": "A WWII rescue drama about Irena Gut Opdyke hiding Jews in a Nazi major's villa, in which any Christmas or Hanukkah moment is incidental rather than shaping the story.",
+  "referee": "Irena's Vow is a WWII rescue drama whose story and themes are driven by persecution and moral courage, with any Christmas content amounting to at most a passing scene.",
+  "title": "Irena's Vow",
+  "version": 2,
+  "year": "2024"
+ },
  "1026941": {
   "confidence": "medium",
   "haiku": "about",
@@ -731,6 +743,18 @@
   "version": 2,
   "year": "2022"
  },
+ "1028560": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A holiday TV-movie-style romance/family drama whose plot centers on reuniting a family through celebrating Christmas and Kwanzaa, making the holidays the subject.",
+  "referee": null,
+  "title": "Holiday Heritage",
+  "version": 2,
+  "year": "2022"
+ },
  "1028561": {
   "confidence": "medium",
   "haiku": "about",
@@ -836,6 +860,18 @@
   "reason": "A made-for-TV Christmas romance built around a 12-day countdown to Christmas Eve, so the holiday frames the whole story in the Hallmark-style genre.",
   "referee": "It is a made-for-TV Christmas romance built around a 12-day countdown to Christmas Eve, exactly the Hallmark-style holiday romance the 'about' category describes.",
   "title": "The Holiday Dating Guide",
+  "version": 2,
+  "year": "2022"
+ },
+ "1031091": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A made-for-TV Christmas romance about a pastry chef compiling a Christmas cookbook and chasing a gingerbread recipe, with the holiday as its core subject.",
+  "referee": null,
+  "title": "Baking All the Way",
   "version": 2,
   "year": "2022"
  },
@@ -1126,6 +1162,18 @@
   "title": "The Ref",
   "version": 2,
   "year": "1994"
+ },
+ "1092329": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": true,
+  "level": "about",
+  "opus": "about",
+  "reason": "A musical retelling of the Nativity story of Mary and Joseph's journey to Bethlehem and Jesus's birth, which is the origin story of Christmas itself and is marketed as a Christmas film.",
+  "referee": null,
+  "title": "Journey to Bethlehem",
+  "version": 2,
+  "year": "2023"
  },
  "1097870": {
   "confidence": "high",
@@ -2278,6 +2326,18 @@
   "title": "Christmas Karma",
   "version": 2,
   "year": "2025"
+ },
+ "1243381": {
+  "confidence": "medium",
+  "haiku": "set_at",
+  "knows_film": true,
+  "level": "about",
+  "opus": "about",
+  "reason": "Netflix's 2024 biblical drama retells the Nativity story from Mary's perspective, culminating in Jesus's birth, so the Christmas story is its subject even though it isn't a modern holiday-celebration film.",
+  "referee": "The film is a retelling of the Nativity, the very event Christmas commemorates, so the Christmas story is its subject rather than a backdrop or mood-setter.",
+  "title": "Mary",
+  "version": 2,
+  "year": "2024"
  },
  "124601": {
   "confidence": "high",
@@ -4919,6 +4979,42 @@
   "version": 2,
   "year": "2026"
  },
+ "1773266": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "This appears to be a formulaic Hallmark-style Christmas romance in which a career woman returns home for the holiday and rekindles love, so the Christmas spirit is central to the story.",
+  "referee": "It is a formulaic holiday-homecoming Christmas romance with a Christmas-pun title, the very type of film the guidelines name as \"about.\"",
+  "title": "Barking All the Way",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773270": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "This appears to be a TV-style Christmas romance built around a Christmas gala, Christmas music and a Christmas gift mission, so the holiday is central to the story.",
+  "referee": "A TV-style Christmas romance whose gala setting, Christmas-music theme, Nat King Cole connection and Christmas-gift mission make the holiday and its spirit the heart of the story.",
+  "title": "Hearts All Aglow",
+  "version": 2,
+  "year": "2026"
+ },
+ "1773275": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "I don't know this film specifically, but the Christmas keyword, the 'Noelle' title and the Hallmark-style premise strongly suggest a Christmas romance centered on the holiday.",
+  "referee": "The Christmas-pun title, the christmas keyword and a classic holiday-romance premise point to a Christmas romance centered on the season's spirit, though this rests on inference since I have no specific knowledge of the film.",
+  "title": "Noelle Nomads",
+  "version": 2,
+  "year": "2026"
+ },
  "1773280": {
   "confidence": "high",
   "haiku": "about",
@@ -5267,6 +5363,18 @@
   "version": 2,
   "year": "2026"
  },
+ "1799526": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "The title and premise mark it as a Hallmark-style Christmas romance in which the holiday is likely central to the story, though I don't know the film itself.",
+  "referee": "The Christmas-titled hometown second-chance romance is a near-certain example of the holiday TV romance genre, where Christmas frames the whole story and its emotional payoff, though this rests on the title and premise since the film itself is unknown.",
+  "title": "Letters from Christmas Past",
+  "version": 2,
+  "year": "2026"
+ },
  "1800082": {
   "confidence": "medium",
   "haiku": "about",
@@ -5362,6 +5470,18 @@
   "title": "A Merry Marvel Christmas Carol",
   "version": 2,
   "year": "2025"
+ },
+ "1883989": {
+  "confidence": "medium",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "I don't know this film, but it appears to be a TV-style Christmas romance built around a Christmas blizzard, which typically makes the holiday central.",
+  "referee": "As a Christmas-titled, TV-style holiday romance built around a Christmas blizzard, the film almost certainly makes Christmas and its spirit the heart of the story, fitting the Hallmark-romance model of 'about'.",
+  "title": "A Very Husky Christmas",
+  "version": 2,
+  "year": "2026"
  },
  "18846": {
   "confidence": "high",
@@ -11303,6 +11423,18 @@
   "version": 2,
   "year": "2019"
  },
+ "631409": {
+  "confidence": "high",
+  "haiku": "about",
+  "knows_film": false,
+  "level": "about",
+  "opus": "about",
+  "reason": "A made-for-TV Christmas romance whose arc centers on restoring the heroine's faith in Christmas and a holiday miracle, making the holiday its subject.",
+  "referee": null,
+  "title": "Christmas in Montana",
+  "version": 2,
+  "year": "2019"
+ },
  "631420": {
   "confidence": "high",
   "haiku": "about",
@@ -13030,6 +13162,18 @@
   "title": "The Berenstain Bears' Christmas Tree",
   "version": 2,
   "year": "1979"
+ },
+ "8358": {
+  "confidence": "medium",
+  "haiku": "set_at",
+  "knows_film": true,
+  "level": "adjacent",
+  "opus": "adjacent",
+  "reason": "Chuck leaves on a business trip from a family Christmas dinner, where he gives Kelly a ring and promises to be back by New Year's, but the holiday is only the framing departure point for a survival story that has nothing to do with the season.",
+  "referee": "Christmas frames only Chuck's departure and the gift exchange before a long survival story that has nothing to do with the season, so the holiday is backdrop that could be moved with little loss.",
+  "title": "Cast Away",
+  "version": 2,
+  "year": "2000"
  },
  "83774": {
   "confidence": "medium",

@@ -1660,6 +1660,27 @@
   "title": "A Big Fat Family Christmas",
   "year": "2022"
  },
+ "1028560": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "This appears to be a dialogue-driven holiday family romance TV movie about Christmas and Kwanzaa with no indication of on-screen musical performances, though I don't know the specific film well enough to rule out a brief song scene.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this title specifically; the description and genres point to a family reconciliation romance told through dialogue, with no sign of on-screen musical numbers beyond possible background holiday music.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Holiday Heritage",
+  "year": "2022"
+ },
  "1028561": {
   "fable": {
    "kind": "none",
@@ -1903,6 +1924,27 @@
    "version": 1
   },
   "title": "The Holiday Dating Guide",
+  "year": "2022"
+ },
+ "1031091": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "A Christmas TV romance about a pastry chef and a bakery owner that's told through dialogue, with no known on-screen musical performances beyond possible background carols.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "This looks like a standard Christmas romcom about a pastry chef and a bakery owner; I don't know the film specifically, but nothing suggests on-screen singing beyond possible background carols on the soundtrack.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Baking All the Way",
   "year": "2022"
  },
  "1031454": {
@@ -2550,6 +2592,27 @@
   },
   "title": "The Ref",
   "year": "1994"
+ },
+ "1092329": {
+  "music_hint": true,
+  "opus": {
+   "confidence": "high",
+   "kind": "musical",
+   "knows_film": true,
+   "reason": "Journey to Bethlehem is a full-fledged nativity musical (with Fiona Palomo, Milo Manheim, and Antonio Banderas as Herod) in which characters sing original pop songs and classic carols that drive the story.",
+   "songs": 14,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "high",
+   "kind": "musical",
+   "knows_film": true,
+   "reason": "Journey to Bethlehem is a 2023 Christmas musical retelling the nativity story, with Mary, Joseph, and Herod singing original pop-style songs throughout that drive the plot and emotions.",
+   "songs": 12,
+   "version": 1
+  },
+  "title": "Journey to Bethlehem",
+  "year": "2023"
  },
  "1097870": {
   "fable": {
@@ -5050,6 +5113,27 @@
   },
   "title": "Christmas Karma",
   "year": "2025"
+ },
+ "1243381": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "Netflix's 2024 biblical drama by D.J. Caruso tells Mary's story through dialogue and action against an orchestral score, with no song performances to speak of.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "high",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "Netflix's 2024 biblical drama Mary is a dialogue-driven story of Mary and Herod's pursuit, with only a score and no notable on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Mary",
+  "year": "2024"
  },
  "124601": {
   "fable": {
@@ -10513,6 +10597,76 @@
   "title": "Winter Wonderlanes",
   "year": "2026"
  },
+ "1773266": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV movie specifically, and nothing in its description or keywords suggests on-screen musical performances beyond what a typical dog-themed holiday romance would include.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "This looks like a standard holiday romantic comedy about a realtor, a dog and a high school sweetheart, with no sign of on-screen singing beyond a possible carol moment, and I don't know this 2026 title specifically.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Barking All the Way",
+  "year": "2026"
+ },
+ "1773270": {
+  "fable": {
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, but its music-museum gala setting with a legendary singer suggests a performance or two while the plot about an interview and reclaiming autographed sheet music is clearly dialogue-driven.",
+   "version": 1,
+   "why_asked": "unsure"
+  },
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance; it is set at a music museum gala with a legendary singer, so a performance or two is likely, but the story centers on dialogue-driven quests for an interview and a piece of sheet music.",
+   "songs": 2,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV movie; going by the description, it is a romance set around a music museum gala, so it likely includes a performance or two (such as the niece or Tasha singing) but is driven by dialogue.",
+   "songs": 2,
+   "version": 1
+  },
+  "title": "Hearts All Aglow",
+  "year": "2026"
+ },
+ "1773275": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, and its description of a doctor stranded at a campground suggests a typical dialogue-driven holiday romance with no featured song performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV romance, and its description and genres (romance, Christmas, campground) suggest a standard dialogue-driven holiday movie with no sign of on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Noelle Nomads",
+  "year": "2026"
+ },
  "1773280": {
   "music_hint": false,
   "opus": {
@@ -11170,6 +11324,27 @@
   "title": "Mending Hearts for Christmas",
   "year": "2026"
  },
+ "1799526": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 TV romance, and nothing in its description or genres points to on-screen musical performances, so it's likely a standard dialogue-driven holiday rom-com.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 TV romance, and its comedy-romance premise about delivering an old love letter suggests a dialogue-driven story with no on-screen songs.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Letters from Christmas Past",
+  "year": "2026"
+ },
  "1800082": {
   "fable": {
    "kind": "none",
@@ -11319,6 +11494,27 @@
   },
   "title": "A Merry Marvel Christmas Carol",
   "year": "2025"
+ },
+ "1883989": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't know this 2026 title, but it is described as a dialogue-driven Christmas romance about a blizzard rescue with huskies, and nothing suggests on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't recognize this 2026 title; the description and romance genre point to a standard holiday romance with dialogue-driven storytelling and no on-screen musical performances.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "A Very Husky Christmas",
+  "year": "2026"
  },
  "18846": {
   "music_hint": false,
@@ -23184,6 +23380,34 @@
   "title": "A Christmas Miracle",
   "year": "2019"
  },
+ "631409": {
+  "fable": {
+   "kind": "none",
+   "knows_film": true,
+   "reason": "Christmas in Montana is a Hallmark Movies & Mysteries ranch romance (Kellie Martin, Colin Ferguson) told entirely in dialogue, with no on-screen song performances beyond incidental holiday moments.",
+   "version": 1,
+   "why_asked": "unsure"
+  },
+  "music_hint": false,
+  "opus": {
+   "confidence": "medium",
+   "kind": "none",
+   "knows_film": false,
+   "reason": "I don't specifically know this 2019 TV movie, but it reads as a standard dialogue-driven Christmas ranch romance with no indication that songs are performed on screen.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "low",
+   "kind": "some_songs",
+   "knows_film": true,
+   "reason": "This is a Hallmark-style romance (Christmas in Montana, 2019) told mostly through dialogue; I recall it as a ranch romance with at most a carol or a single performance moment, not a song-driven story.",
+   "songs": 1,
+   "version": 1
+  },
+  "title": "Christmas in Montana",
+  "year": "2019"
+ },
  "631420": {
   "music_hint": false,
   "opus": {
@@ -26757,6 +26981,27 @@
   },
   "title": "The Berenstain Bears' Christmas Tree",
   "year": "1979"
+ },
+ "8358": {
+  "music_hint": false,
+  "opus": {
+   "confidence": "high",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "Cast Away is a survival drama with almost no music at all; there are no on-screen song performances beyond perhaps a brief hummed moment, and the sparse score plays only on the soundtrack.",
+   "songs": 0,
+   "version": 1
+  },
+  "sonnet": {
+   "confidence": "high",
+   "kind": "none",
+   "knows_film": true,
+   "reason": "Cast Away is a survival drama with almost no music; the only singing is incidental background such as a brief Christmas moment, and no songs are performed on screen as a feature.",
+   "songs": 0,
+   "version": 1
+  },
+  "title": "Cast Away",
+  "year": "2000"
  },
  "83774": {
   "fable": {
